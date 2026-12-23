@@ -1,0 +1,9 @@
+# YT-Leetcode
+
+Java solutions from my daily LeetCode video series. One folder per problem, each with:
+- `Solution.java`: brute force, optimal solution, and stress tests (`javac Solution.java && java Solution`)
+- `README.md`: the key idea and complexity
+
+| Date | # | Problem | Difficulty |
+|---|---|---|---|
+| 2026-12-23 | 2262 | [Total Appeal of A String](2262-total-appeal-of-a-string) | Hard |
