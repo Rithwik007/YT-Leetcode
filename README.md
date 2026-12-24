@@ -7,3 +7,4 @@ Java solutions from my daily LeetCode video series. One folder per problem, each
 | Date | # | Problem | Difficulty |
 |---|---|---|---|
 | 2026-12-23 | 2262 | [Total Appeal of A String](2262-total-appeal-of-a-string) | Hard |
+| 2026-12-24 | 319 | [Bulb Switcher](319-bulb-switcher) | Medium |
