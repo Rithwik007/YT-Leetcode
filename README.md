@@ -11,3 +11,4 @@ Java solutions from my daily LeetCode video series. One folder per problem, each
 | 2026-12-25 | 672 | [Bulb Switcher II](672-bulb-switcher-ii) | Medium |
 | 2026-12-26 | 3842 | [Toggle Light Bulbs](3842-toggle-light-bulbs) | Easy |
 | 2026-12-27 | 3894 | [Traffic Signal Color](3894-traffic-signal-color) | Easy |
+| 2026-12-28 | 3964 | [Minimum Lights to Illuminate a Road](3964-minimum-lights-to-illuminate-a-road) | Medium |
