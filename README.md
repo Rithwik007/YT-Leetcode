@@ -14,3 +14,4 @@ Java solutions from my daily LeetCode video series. One folder per problem, each
 | 2026-12-28 | 3964 | [Minimum Lights to Illuminate a Road](3964-minimum-lights-to-illuminate-a-road) | Medium |
 | 2026-12-29 | 3530 | [Maximum Profit from Valid Topological Order in DAG](3530-maximum-profit-from-valid-topological-order-in-dag) | Hard |
 | 2026-12-30 | 2053 | [Kth Distinct String in an Array](2053-kth-distinct-string-in-an-array) | Easy |
+| 2026-12-31 | 1791 | [Find Center of Star Graph](1791-find-center-of-star-graph) | Easy |
