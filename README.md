@@ -16,3 +16,4 @@ Java solutions from my daily LeetCode video series. One folder per problem, each
 | 2026-12-30 | 2053 | [Kth Distinct String in an Array](2053-kth-distinct-string-in-an-array) | Easy |
 | 2026-12-31 | 1791 | [Find Center of Star Graph](1791-find-center-of-star-graph) | Easy |
 | 2027-01-01 | 278 | [First Bad Version](278-first-bad-version) | Easy |
+| 2027-01-02 | 1796 | [Second Largest Digit in a String](1796-second-largest-digit-in-a-string) | Easy |
